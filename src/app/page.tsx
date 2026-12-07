@@ -43,7 +43,7 @@ export default function Home() {
             style={{ animationDelay: "320ms" }}
           >
             <a
-              href="#projects"
+              href="#clients"
               className="rounded-full bg-fg px-5 py-2.5 text-sm font-medium text-bg transition-opacity hover:opacity-85"
             >
               View my work
@@ -157,43 +157,11 @@ export default function Home() {
           </ul>
         </section>
 
-        {/* Projects */}
-        <section id="projects" className="scroll-mt-20">
-          <SectionTitle n="04" title="Selected projects" />
-          <div className="grid gap-4 sm:grid-cols-2">
-            {profile.projects.map((p) => {
-              const Card = p.href ? "a" : "div";
-              return (
-              <Card
-                key={p.name}
-                {...(p.href ? { href: p.href, target: "_blank", rel: "noreferrer" } : {})}
-                className="group flex flex-col rounded-xl border border-line bg-card/50 p-6 transition-all hover:-translate-y-1 hover:border-muted"
-              >
-                <div className="flex items-start justify-between gap-4">
-                  <h3 className="font-medium">{p.name}</h3>
-                  {p.href && (
-                    <span className="text-muted transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent">
-                      ↗
-                    </span>
-                  )}
-                </div>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
-                <ul className="mt-5 flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs text-muted">
-                  {p.tags.map((t) => (
-                    <li key={t}>{t}</li>
-                  ))}
-                </ul>
-              </Card>
-              );
-            })}
-          </div>
-        </section>
-
         <Playground />
 
         {/* Contact */}
         <section id="contact" className="scroll-mt-20">
-          <SectionTitle n="06" title="Contact" />
+          <SectionTitle n="05" title="Contact" />
           <div className="rounded-2xl border border-line p-8 sm:p-12">
             <h3 className="text-3xl font-semibold tracking-tight sm:text-4xl">
               Let&apos;s build something together.

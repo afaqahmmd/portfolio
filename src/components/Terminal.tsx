@@ -10,7 +10,7 @@ const HELP: [string, string][] = [
   ["help", "list commands"],
   ["about", "who I am"],
   ["skills", "what I work with"],
-  ["projects", "things I've built"],
+  ["projects", "clients & projects"],
   ["contact", "how to reach me"],
   ["play <snake|memory|reflex>", "launch a game"],
   ["theme", "toggle light / dark"],
@@ -45,10 +45,11 @@ function run(raw: string, close: () => void): ReactNode | "clear" {
     case "projects":
       return (
         <ul>
-          {profile.projects.map((p) => (
-            <li key={p.name}>
-              <span className="text-accent">{p.name}</span>
-              <span className="text-muted"> — {p.tags.join(", ")}</span>
+          {profile.clients.map((c) => (
+            <li key={c.name}>
+              <a className="text-accent underline" href={c.href} target="_blank" rel="noreferrer">
+                {c.name}
+              </a>
             </li>
           ))}
         </ul>

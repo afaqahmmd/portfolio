@@ -3,13 +3,6 @@
 //  Everything on the page is driven from here.
 // ─────────────────────────────────────────────────────────────
 
-type Project = {
-  name: string;
-  description: string;
-  tags: string[];
-  href?: string; // leave out to render a non-clickable card
-};
-
 export const profile = {
   name: "Afaq Ahmed",
   role: "Full Stack Developer",
@@ -103,30 +96,10 @@ export const profile = {
     { name: "Advanced RCM Solution", href: "https://advancedrcmsolution.com/" },
     { name: "Premier Care Billing", href: "https://premiercarebilling.com/" },
     { name: "Bright Path RCM", href: "https://www.brightpathrcm.com" },
+    { name: "MAREN Skin Studio", href: "https://marenfashionwebsite.vercel.app/" },
+    { name: "CORES Studio", href: "https://coresconcept.vercel.app/" },
+    { name: "ZUST Studio", href: "https://zust-zeta.vercel.app/" },
   ],
-  projects: [
-    {
-      name: "MAREN Skin Studio",
-      description:
-        "A single-product skincare storefront with ingredient breakdowns, a step-by-step ritual guide, clinical results charts and a shop section with size selection and an add-to-bag flow.",
-      tags: ["E-commerce", "Landing page", "Responsive"],
-      href: "https://marenfashionwebsite.vercel.app/",
-    },
-    {
-      name: "CORES Studio",
-      description:
-        "A portfolio site for a digital studio, featuring an interactive WebGL shader playground, selected work, capabilities and contact sections.",
-      tags: ["WebGL", "Shaders", "Agency site"],
-      href: "https://coresconcept.vercel.app/",
-    },
-    {
-      name: "ZUST Studio",
-      description:
-        "A motion-heavy site for a brand studio, with a horizontal scrolling work gallery, services, studio stats and a contact and newsletter section.",
-      tags: ["Animation", "Agency site", "Responsive"],
-      href: "https://zust-zeta.vercel.app/",
-    },
-  ] as Project[],
 };
 
 export type Profile = typeof profile;
