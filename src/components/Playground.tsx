@@ -30,7 +30,7 @@ export default function Playground() {
 
   return (
     <section id="playground" ref={ref} className="scroll-mt-20">
-      <SectionTitle n="04" title="Playground" />
+      <SectionTitle n="05" title="Playground" />
       <p className="mb-8 max-w-xl text-muted">
         A few tiny games built from scratch. Scores are saved locally, so go ahead and beat your
         best.

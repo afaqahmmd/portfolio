@@ -177,7 +177,7 @@ export default function Terminal() {
           <button onClick={() => setOpen(false)} aria-label="Close" className="h-3 w-3 rounded-full bg-red-400/80" />
           <span className="h-3 w-3 rounded-full bg-yellow-400/80" />
           <span className="h-3 w-3 rounded-full bg-green-400/80" />
-          <span className="ml-3 font-mono text-xs text-muted">guest@portfolio — zsh</span>
+          <span className="ml-3 font-mono text-xs text-muted">guest@afaq — zsh</span>
         </div>
         <div
           ref={bodyRef}

@@ -50,7 +50,18 @@ export const profile = {
   },
   experience: [
     {
-      period: "2025 — Now",
+      period: "08/2026 — Now",
+      title: "Full Stack Developer",
+      company: "Peersol Technologies",
+      summary:
+        "Building AI-powered hiring and ERP platforms across the full stack.",
+      highlights: [
+        "Worked on a hiring platform that lets recruiters add jobs and manage candidates, with AI-based interview handling and scoring.",
+        "Developed an ERP web platform with organizations, HR, workflows and payroll modules.",
+      ],
+    },
+    {
+      period: "2025 — 2026",
       title: "Full Stack Developer",
       company: "CortechSols",
       summary:
@@ -86,30 +97,34 @@ export const profile = {
       ],
     },
   ],
+  clients: [
+    { name: "HiringWise", href: "https://hiringwise.ai" },
+    { name: "Captar", href: "https://captar.co.uk" },
+    { name: "Advanced RCM Solution", href: "https://advancedrcmsolution.com/" },
+    { name: "Premier Care Billing", href: "https://premiercarebilling.com/" },
+    { name: "Bright Path RCM", href: "https://www.brightpathrcm.com" },
+  ],
   projects: [
     {
-      name: "Gaith Marketing Tool",
+      name: "MAREN Skin Studio",
       description:
-        "A marketing platform with campaign and employee management, an AI support chatbot and analytics dashboards. I designed the front-end and back-end architecture for long-term scale.",
-      tags: ["Next.js", "NestJS", "TypeScript", "Sockets"],
+        "A single-product skincare storefront with ingredient breakdowns, a step-by-step ritual guide, clinical results charts and a shop section with size selection and an add-to-bag flow.",
+      tags: ["E-commerce", "Landing page", "Responsive"],
+      href: "https://marenfashionwebsite.vercel.app/",
     },
     {
-      name: "Voxinsight",
+      name: "CORES Studio",
       description:
-        "A SaaS app that transcribes and analyzes customer-agent conversations across audio and chat, with multi-format uploads and dynamic reporting dashboards.",
-      tags: ["React", "JavaScript", "Bootstrap"],
+        "A portfolio site for a digital studio, featuring an interactive WebGL shader playground, selected work, capabilities and contact sections.",
+      tags: ["WebGL", "Shaders", "Agency site"],
+      href: "https://coresconcept.vercel.app/",
     },
     {
-      name: "Kitab App",
+      name: "ZUST Studio",
       description:
-        "An educational mobile app teaching Arabic fundamentals through a gamified experience, with tutor feedback built in for learners of all ages.",
-      tags: ["React Native", "TypeScript", "Expo"],
-    },
-    {
-      name: "Circle K Dashboard",
-      description:
-        "A central dashboard tracking operational data across fuel stations and pipelines, with Google Maps for real-time asset locations.",
-      tags: ["Next.js", "NestJS", "PostgreSQL", "Google Maps"],
+        "A motion-heavy site for a brand studio, with a horizontal scrolling work gallery, services, studio stats and a contact and newsletter section.",
+      tags: ["Animation", "Agency site", "Responsive"],
+      href: "https://zust-zeta.vercel.app/",
     },
   ] as Project[],
 };

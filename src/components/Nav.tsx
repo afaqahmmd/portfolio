@@ -6,6 +6,7 @@ import { emit, toggleTheme } from "@/lib/events";
 const links = [
   { href: "#about", label: "About" },
   { href: "#work", label: "Work" },
+  { href: "#clients", label: "Clients" },
   { href: "#projects", label: "Projects" },
   { href: "#playground", label: "Play" },
   { href: "#contact", label: "Contact" },
@@ -36,7 +37,7 @@ export default function Nav() {
     >
       <nav className="mx-auto flex h-14 max-w-5xl items-center justify-between px-6">
         <a href="#top" className="font-mono text-sm font-semibold tracking-tight">
-          <span className="text-accent">~/</span>portfolio
+          <span className="text-accent">~/</span>afaq
         </a>
         <div className="flex items-center gap-1 sm:gap-2">
           <ul className="hidden items-center gap-1 sm:flex">

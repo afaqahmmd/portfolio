@@ -130,9 +130,36 @@ export default function Home() {
           </ol>
         </section>
 
+        {/* Clients */}
+        <section id="clients" className="scroll-mt-20">
+          <SectionTitle n="03" title="Active clients & projects" />
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {profile.clients.map((c) => (
+              <li key={c.name}>
+                <a
+                  href={c.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center justify-between gap-4 rounded-xl border border-line bg-card/50 px-5 py-4 transition-all hover:-translate-y-1 hover:border-muted"
+                >
+                  <div className="min-w-0">
+                    <h3 className="font-medium">{c.name}</h3>
+                    <p className="mt-1 truncate font-mono text-xs text-muted">
+                      {c.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                    </p>
+                  </div>
+                  <span className="text-muted transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent">
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         {/* Projects */}
         <section id="projects" className="scroll-mt-20">
-          <SectionTitle n="03" title="Selected projects" />
+          <SectionTitle n="04" title="Selected projects" />
           <div className="grid gap-4 sm:grid-cols-2">
             {profile.projects.map((p) => {
               const Card = p.href ? "a" : "div";
@@ -166,7 +193,7 @@ export default function Home() {
 
         {/* Contact */}
         <section id="contact" className="scroll-mt-20">
-          <SectionTitle n="05" title="Contact" />
+          <SectionTitle n="06" title="Contact" />
           <div className="rounded-2xl border border-line p-8 sm:p-12">
             <h3 className="text-3xl font-semibold tracking-tight sm:text-4xl">
               Let&apos;s build something together.
